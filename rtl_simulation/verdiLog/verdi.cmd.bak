@@ -1,0 +1,24 @@
+simSetSimulator "-vcssv" -exec \
+           "/home/student/Downloads/23bec090/RTL2GDSII/rtl_simulation/simv" \
+           -args "verdi"
+debImport "-dbdir" \
+          "/home/student/Downloads/23bec090/RTL2GDSII/rtl_simulation/simv.daidir"
+debLoadSimResult \
+           /home/student/Downloads/23bec090/RTL2GDSII/rtl_simulation/novas.fsdb
+wvCreateWindow
+verdiSetActWin -win $_nWave2
+verdiWindowResize -win $_Verdi_1 "233" "27" "900" "700"
+verdiSetActWin -dock widgetDock_MTB_SOURCE_TAB_1
+srcHBSelect "fullbittest.du" -win $_nTrace1
+verdiSetActWin -dock widgetDock_<Inst._Tree>
+srcHBSelect "fullbittest" -win $_nTrace1
+schCreateWindow -delim "." -win $_nSchema1 -scope "fullbittest"
+verdiSetActWin -win $_nSchema_3
+schSelect -win $_nSchema3 -inst "du"
+schPushViewIn -win $_nSchema3
+srcHierTreeSort -win $_nTrace1 -hierAscending
+verdiSetActWin -dock widgetDock_<Inst._Tree>
+srcHBSelect "fullbittest.du" -win $_nTrace1
+srcHBSelect "fullbittest.du" -win $_nTrace1
+srcHBSelect "fullbittest" -win $_nTrace1
+debExit

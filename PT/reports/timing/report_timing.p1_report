@@ -1,0 +1,96 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min_max
+	-nosplit
+	-input_pins
+	-nets
+	-slack_lesser_than 0.000000
+	-max_paths 1
+	-sort_by slack
+Design : ful_bit
+Version: W-2024.09
+Date   : Mon Jun  2 17:16:21 2025
+****************************************
+
+No constrained paths.
+
+
+  Startpoint: inb[0] (input port clocked by clk)
+  Endpoint: c_out_reg (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                              Fanout       Incr       Path
+  ----------------------------------------------------------------------
+  clock clk (rise edge)                       0.000000   0.000000
+  clock network delay (ideal)                 0.000000   0.000000
+  input external delay                        0.500000   0.500000 f
+  inb[0] (in)                                 0.000000 & 0.500000 f
+  inb[0] (net)                          4 
+  ctmTdsLR_3_443/A2 (NAND2X0_RVT)             0.000031 & 0.500031 f
+  ctmTdsLR_3_443/Y (NAND2X0_RVT)              0.289724 & 0.789755 r
+  tmp_net13 (net)                       1 
+  ctmTdsLR_1_441/A2 (NAND3X0_RVT)             0.000005 & 0.789759 r
+  ctmTdsLR_1_441/Y (NAND3X0_RVT)              0.191499 & 0.981258 f
+  n43 (net)                             3 
+  ctmTdsLR_4_471/A2 (NAND2X0_RVT)             0.000021 & 0.981279 f
+  ctmTdsLR_4_471/Y (NAND2X0_RVT)              0.150331 & 1.131609 r
+  tmp_net25 (net)                       1 
+  ctmTdsLR_1_468/A3 (NAND3X0_RVT)             0.000003 & 1.131612 r
+  ctmTdsLR_1_468/Y (NAND3X0_RVT)              0.196920 & 1.328533 f
+  n44 (net)                             4 
+  ctmTdsLR_4_486/A2 (NAND2X0_RVT)             0.000018 & 1.328551 f
+  ctmTdsLR_4_486/Y (NAND2X0_RVT)              0.148120 & 1.476671 r
+  tmp_net38 (net)                       1 
+  ctmTdsLR_1_483/A3 (NAND3X0_RVT)             0.000001 & 1.476671 r
+  ctmTdsLR_1_483/Y (NAND3X0_RVT)              0.170118 & 1.646789 f
+  n45 (net)                             3 
+  ctmTdsLR_2_446/A2 (NAND2X0_RVT)             0.000013 & 1.646802 f
+  ctmTdsLR_2_446/Y (NAND2X0_RVT)              0.142702 & 1.789504 r
+  tmp_net17 (net)                       1 
+  ctmTdsLR_1_445/A1 (NAND2X0_RVT)             0.000003 & 1.789507 r
+  ctmTdsLR_1_445/Y (NAND2X0_RVT)              0.091147 & 1.880654 f
+  n47 (net)                             2 
+  ctmTdsLR_3_500/A1 (NAND2X0_RVT)             0.000011 & 1.880666 f
+  ctmTdsLR_3_500/Y (NAND2X0_RVT)              0.103052 & 1.983717 r
+  tmp_net53 (net)                       1 
+  ctmTdsLR_1_498/A2 (NAND2X0_RVT)             0.000001 & 1.983718 r
+  ctmTdsLR_1_498/Y (NAND2X0_RVT)              0.099509 & 2.083227 f
+  n51 (net)                             3 
+  ctmTdsLR_4_529/A2 (NAND2X0_RVT)             0.000012 & 2.083239 f
+  ctmTdsLR_4_529/Y (NAND2X0_RVT)              0.130897 & 2.214136 r
+  tmp_net56 (net)                       1 
+  ctmTdsLR_1_526/A3 (NAND3X0_RVT)             0.000002 & 2.214138 r
+  ctmTdsLR_1_526/Y (NAND3X0_RVT)              0.207699 & 2.421837 f
+  n52 (net)                             2 
+  ctmTdsLR_2_452/A2 (NAND2X0_RVT)             0.000053 & 2.421890 f
+  ctmTdsLR_2_452/Y (NAND2X0_RVT)              0.157353 & 2.579243 r
+  tmp_net21 (net)                       1 
+  ctmTdsLR_1_451/A1 (NAND2X0_RVT)             0.000002 & 2.579245 r
+  ctmTdsLR_1_451/Y (NAND2X0_RVT)              0.108215 & 2.687460 f
+  n54 (net)                             3 
+  ctmTdsLR_4_555/A2 (NAND2X0_RVT)             0.000016 & 2.687476 f
+  ctmTdsLR_4_555/Y (NAND2X0_RVT)              0.122631 & 2.810107 r
+  tmp_net59 (net)                       1 
+  ctmTdsLR_1_552/A3 (NAND3X0_RVT)             0.000004 & 2.810111 r
+  ctmTdsLR_1_552/Y (NAND3X0_RVT)              0.133763 & 2.943874 f
+  c_temp[7] (net)                       1 
+  c_out_reg/D (DFFX1_RVT)                     0.000011 & 2.943884 f
+  data arrival time                                      2.943884
+
+  clock clk (rise edge)                       2.700000   2.700000
+  clock network delay (ideal)                 0.000000   2.700000
+  c_out_reg/CLK (DFFX1_RVT)                              2.700000 r
+  clock reconvergence pessimism               0.000000   2.700000
+  clock uncertainty                           -0.300000  2.400000
+  library setup time                          -0.155434  2.244566
+  data required time                                     2.244566
+  ----------------------------------------------------------------------
+  data required time                                     2.244566
+  data arrival time                                      -2.943884
+  ----------------------------------------------------------------------
+  slack (VIOLATED)                                       -0.699318
+
+
+1

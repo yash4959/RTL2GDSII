@@ -1,0 +1,373 @@
+CRTE_SNAPSHOT_START
+
+SECTION_CRTE_VERSION
+3.0
+
+SECTION_PID
+119853
+
+SECTION_POLLING_INTERVAL
+5
+
+SECTION_DATE_TIME
+Mon Jun 02 14:50:45 IST 2025 (1748856045)
+
+SECTION_OS_VERSION
+osname: Linux
+hostname: ict-chipin.sot.pdpu.ac.in
+arch: x86_64
+release_version: 4.18.0-553.el8_10.x86_64
+
+SECTION_IPC_INFO
+
+------ Message Queues --------
+key        msqid      owner      perms      used-bytes   messages    
+
+------ Shared Memory Segments --------
+key        shmid      owner      perms      bytes      nattch     status      
+0x00000000 4          student    600        524288     2          dest         
+
+------ Semaphore Arrays --------
+key        semid      owner      perms      nsems     
+
+
+SECTION_ULIMIT
+core file size          (blocks, -c) 0
+data seg size           (kbytes, -d) unlimited
+scheduling priority             (-e) 0
+file size               (blocks, -f) unlimited
+pending signals                 (-i) 62173
+max locked memory       (kbytes, -l) 64
+max memory size         (kbytes, -m) unlimited
+open files                      (-n) 262144
+pipe size            (512 bytes, -p) 8
+POSIX message queues     (bytes, -q) 819200
+real-time priority              (-r) 0
+stack size              (kbytes, -s) 16384
+cpu time               (seconds, -t) unlimited
+max user processes              (-u) 62173
+virtual memory          (kbytes, -v) unlimited
+file locks                      (-x) unlimited
+
+SECTION_SYSCONF
+_SC_THREAD_SAFE_FUNCTIONS= 200809
+_SC_CLK_TCK= 100
+_SC_OPEN_MAX= 262144
+_SC_PAGE_SIZE= 4096
+_SC_ARG_MAX= 4194304
+_SC_CHILD_MAX= 62173
+_SC_LINE_MAX= 2048
+
+SECTION_FULL_COMMAND
+/home/synopsys_install/prime/W-2024.09/linux64/syn/bin/pt_shell_exec -root_path /home/synopsys_install/prime/W-2024.09 -shell Timing
+
+SECTION_CPUINFO
+total_core: 12
+
+model_name:  Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb invpcid_single pti ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp md_clear flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 4300
+core_per_socket: 0
+stepping: 10
+cache_size_kb: 12288
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb invpcid_single pti ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp md_clear flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 3200
+core_per_socket: 0
+stepping: 10
+cache_size_kb: 12288
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb invpcid_single pti ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp md_clear flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 3200
+core_per_socket: 0
+stepping: 10
+cache_size_kb: 12288
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb invpcid_single pti ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp md_clear flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 3200
+core_per_socket: 0
+stepping: 10
+cache_size_kb: 12288
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb invpcid_single pti ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp md_clear flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 3200
+core_per_socket: 0
+stepping: 10
+cache_size_kb: 12288
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb invpcid_single pti ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp md_clear flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 3200
+core_per_socket: 0
+stepping: 10
+cache_size_kb: 12288
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb invpcid_single pti ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp md_clear flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 3200
+core_per_socket: 0
+stepping: 10
+cache_size_kb: 12288
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb invpcid_single pti ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp md_clear flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 4471
+core_per_socket: 0
+stepping: 10
+cache_size_kb: 12288
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb invpcid_single pti ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp md_clear flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 3200
+core_per_socket: 0
+stepping: 10
+cache_size_kb: 12288
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb invpcid_single pti ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp md_clear flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 3200
+core_per_socket: 0
+stepping: 10
+cache_size_kb: 12288
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb invpcid_single pti ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp md_clear flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 3200
+core_per_socket: 0
+stepping: 10
+cache_size_kb: 12288
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb invpcid_single pti ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp md_clear flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 3200
+core_per_socket: 0
+stepping: 10
+cache_size_kb: 12288
+ht: 0
+
+SECTION_OS_RELEASE_VERSION
+Rocky Linux release 8.10 (Green Obsidian)
+
+
+SECTION_SYS/VM
+/proc/sys/vm/admin_reserve_kbytes:8192
+/proc/sys/vm/block_dump:0
+/proc/sys/vm/compact_unevictable_allowed:1
+/proc/sys/vm/compaction_proactiveness:0
+/proc/sys/vm/dirty_background_bytes:0
+/proc/sys/vm/dirty_background_ratio:10
+/proc/sys/vm/dirty_bytes:0
+/proc/sys/vm/dirty_expire_centisecs:3000
+/proc/sys/vm/dirty_ratio:40
+/proc/sys/vm/dirty_writeback_centisecs:500
+/proc/sys/vm/dirtytime_expire_seconds:43200
+/proc/sys/vm/drop_caches:0
+/proc/sys/vm/extfrag_threshold:500
+/proc/sys/vm/force_cgroup_v2_swappiness:0
+/proc/sys/vm/hugetlb_shm_group:0
+/proc/sys/vm/laptop_mode:0
+/proc/sys/vm/legacy_va_layout:0
+/proc/sys/vm/legacy_willneed_readahead:0
+/proc/sys/vm/lowmem_reserve_ratio:256	256	32	0	0
+/proc/sys/vm/max_map_count:65530
+/proc/sys/vm/memory_failure_early_kill:0
+/proc/sys/vm/memory_failure_recovery:1
+/proc/sys/vm/min_free_kbytes:67584
+/proc/sys/vm/min_slab_ratio:5
+/proc/sys/vm/min_unmapped_ratio:1
+/proc/sys/vm/mmap_min_addr:4096
+/proc/sys/vm/nr_hugepages:0
+/proc/sys/vm/nr_hugepages_mempolicy:0
+/proc/sys/vm/nr_overcommit_hugepages:0
+/proc/sys/vm/numa_stat:1
+/proc/sys/vm/numa_zonelist_order:Node
+/proc/sys/vm/oom_dump_tasks:1
+/proc/sys/vm/oom_kill_allocating_task:0
+/proc/sys/vm/overcommit_kbytes:0
+/proc/sys/vm/overcommit_memory:0
+/proc/sys/vm/overcommit_ratio:50
+/proc/sys/vm/page-cluster:3
+/proc/sys/vm/page_lock_unfairness:5
+/proc/sys/vm/panic_on_oom:0
+/proc/sys/vm/percpu_pagelist_fraction:0
+/proc/sys/vm/stat_interval:1
+/proc/sys/vm/swappiness:10
+/proc/sys/vm/user_reserve_kbytes:131072
+/proc/sys/vm/vfs_cache_pressure:100
+/proc/sys/vm/watermark_boost_factor:15000
+/proc/sys/vm/watermark_scale_factor:10
+/proc/sys/vm/zone_reclaim_mode:0
+
+
+SECTION_SWAP
+swap_partition: /dev/dm-1
+size_gb: 7
+
+CRTE_SNAPSHOT_END
+
+CRTE_PERIODIC_START 1 1748856045966
+
+SECTION_MPSTAT
+total_core: 12
+
+CPU     %user   %kernel %wait   %idle   
+all   4.811878 5.675315 0.206302 89.306503
+0     0.637010 0.555438 0.275995 98.531555
+1     15.373030 16.948393 0.034601 67.643974
+2     15.086622 16.822655 0.002050 68.088669
+3     15.701715 16.562855 0.022354 67.713074
+4     15.690313 16.331755 0.009688 67.968246
+5     16.347773 18.392164 0.007361 65.252701
+6     12.201483 14.216645 0.055255 73.526619
+7     11.845841 20.204031 0.048091 67.902039
+8     13.559742 19.319159 0.020212 67.100891
+9     13.883207 17.635300 0.031941 68.449547
+10     14.612905 20.144701 0.015543 65.226852
+11     15.903700 17.404345 0.225577 66.466377
+SECTION_LOADAVG
+0.50 0.15 0.19 2/703 122732
+
+SECTION_PID_STATUS
+name: pt_shell_exec
+state: 1
+vmsize: 3159708
+vmrss: 1024316
+vmdata: 1334256
+vmstk: 192
+vmexe: 602988
+vmlib: 425768
+threads: 38
+
+SECTION_PROCESS_CPU_UTIL
+pid: 119853
+cpu_total_time: 7198667
+cpu_used_time: 68651
+cpu_p: 
+
+SECTION_SYSTEM_CPU_UTIL
+sys_cpu_p: 
+
+SECTION_MEMINFO
+memtotal: 15984804
+memfree: 1455196
+cached: 8107744
+swapcached: 5760
+active: 6782072
+swaptotal: 8191996
+swapfree: 8156804
+
+SECTION_SMAPS
+shared_kb: 15612
+private_kb: 1010376
+
+SECTION_DF
+Filesystem  Size  Used Avail Use%
+filesystem        69G  11G  58G    17
+
+Filesystem    Inodes   IUsed   IFree   IUse%
+filesystem          36700160  209669 36490491   4294949993
+
+SECTION_CWD
+Filesystem  Size  Used Avail Use%
+filesystem        420G  220G  200G    52
+
+Filesystem    Inodes   IUsed   IFree   IUse%
+filesystem          220821504  1063565 219757939   4294966925
+
+SECTION_DF
+Filesystem  Size  Used Avail Use%
+filesystem        69G  11G  58G    17
+
+Filesystem    Inodes   IUsed   IFree   IUse%
+filesystem          36700160  209669 36490491   4294949993
+
+SECTION_SWAP_RATE
+blk_read: 6784
+blk_wrtn: 80480
+swap_in_rate: 
+swap_out_rate: 
+swap_in_rate: 
+swap_out_rate: 
+
+SECTION_FD_SIZE
+files: 42
+total_size: 2195805
+
+SECTION_NET_INTERFACE
+total_eth_avbl: 2
+
+name net_rx_err net_rx_drp net_tx_err net_tx_drp 
+    lo:         0        0        0        0
+enp2s0:         0        413984        0        0
+
+SECTION_NFSSTAT
+Error: Could not collect the data.
+
+SECTION_THREAD_CPU_UTIL
+119853 : 119853 (pt_shell_exec) R 6124 119839 91017 0 -1 4210688 117408 254066 261 79 3539 2304 1231 378 20 0 38 0 18264990 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 8192 8192 2097152 1268285183 0 0 0 17 0 0 0 271 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119856 : 119856 (jemalloc_bg_thd) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18265192 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 2147221247 2097152 1268285183 0 0 0 -1 2 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119857 : 119857 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18265204 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 1 2097152 1268285183 0 0 0 -1 4 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119858 : 119858 (pt_shell_exec) S 6124 119839 91017 0 -1 4210752 2 254066 0 79 0 0 1231 378 20 0 38 0 18265414 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 2147221247 2097152 1268285183 0 0 0 -1 6 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119862 : 119862 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18265624 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 8 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119863 : 119863 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18265624 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 11 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119864 : 119864 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18265624 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 1 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119865 : 119865 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18265624 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 3 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119866 : 119866 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18265624 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 8 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119867 : 119867 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 2179 254066 0 79 0 0 1231 378 20 0 38 0 18265624 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 2 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119868 : 119868 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 24 254066 1 79 1 0 1231 378 20 0 38 0 18265624 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 10 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119869 : 119869 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 1202 254066 2 79 1 0 1231 378 20 0 38 0 18265624 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 1 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119870 : 119870 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 2 254066 0 79 0 0 1231 378 20 0 38 0 18265624 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 5 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119871 : 119871 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 1463 254066 0 79 1 0 1231 378 20 0 38 0 18265624 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 6 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119872 : 119872 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 22 254066 0 79 0 0 1231 378 20 0 38 0 18265624 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 1 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119873 : 119873 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 10520 254066 0 79 30 1 1231 378 20 0 38 0 18265624 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 2 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119874 : 119874 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 1604 254066 2 79 1 0 1231 378 20 0 38 0 18265624 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 1 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119875 : 119875 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 4 254066 0 79 0 0 1231 378 20 0 38 0 18265627 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 3 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119885 : 119885 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 0 254066 0 79 0 0 1231 378 20 0 38 0 18265640 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 4 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119886 : 119886 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 0 254066 0 79 0 0 1231 378 20 0 38 0 18265640 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 2 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119887 : 119887 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 2 254066 0 79 4 3 1231 378 20 0 38 0 18265696 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 7 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119888 : 119888 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 0 254066 0 79 5 3 1231 378 20 0 38 0 18265696 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 10 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119889 : 119889 (pt_shell_exec) S 6124 119839 91017 0 -1 1077952576 0 254066 0 79 4 4 1231 378 20 0 38 0 18265696 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 5 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119967 : 119967 (QXcbEventQueue) S 6124 119839 91017 0 -1 4210752 3 254066 0 79 6 7 1231 378 20 0 38 0 18269345 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 1 0 0 -1 3 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119968 : 119968 (llvmpipe-0) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18269365 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 2147220735 2097152 1268285183 0 0 0 -1 4 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119969 : 119969 (llvmpipe-1) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18269365 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 2147220735 2097152 1268285183 0 0 0 -1 6 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119970 : 119970 (llvmpipe-2) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18269365 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 2147220735 2097152 1268285183 0 0 0 -1 1 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119971 : 119971 (llvmpipe-3) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18269365 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 2147220735 2097152 1268285183 0 0 0 -1 1 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119972 : 119972 (llvmpipe-4) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18269365 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 2147220735 2097152 1268285183 0 0 0 -1 7 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119973 : 119973 (llvmpipe-5) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18269365 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 2147220735 2097152 1268285183 0 0 0 -1 10 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119974 : 119974 (llvmpipe-6) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18269365 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 2147220735 2097152 1268285183 0 0 0 -1 6 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119975 : 119975 (llvmpipe-7) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18269365 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 2147220735 2097152 1268285183 0 0 0 -1 1 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119976 : 119976 (llvmpipe-8) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18269365 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 2147220735 2097152 1268285183 0 0 0 -1 6 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119977 : 119977 (llvmpipe-9) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18269365 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 2147220735 2097152 1268285183 0 0 0 -1 2 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119978 : 119978 (llvmpipe-10) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18269365 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 2147220735 2097152 1268285183 0 0 0 -1 11 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+119979 : 119979 (llvmpipe-11) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18269365 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 2147220735 2097152 1268285183 0 0 0 -1 10 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+120009 : 120009 (Thread (pooled)) S 6124 119839 91017 0 -1 1077952576 1 254066 0 79 0 0 1231 378 20 0 38 0 18269419 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 0 0 0 -1 3 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+120026 : 120026 (pt_shell_exec) S 6124 119839 91017 0 -1 4210752 1 254066 0 79 483 1113 1231 378 20 0 38 0 18269428 3235540992 256079 18446744073709551615 2097152 619552896 140732992041440 0 0 0 8192 2097152 1268285183 1 0 0 -1 6 0 0 0 0 0 620889344 643461912 779849728 140732992049779 140732992049912 140732992049912 140732992057267 0
+
+CRTE_PERIODIC_END 1 1748856045966

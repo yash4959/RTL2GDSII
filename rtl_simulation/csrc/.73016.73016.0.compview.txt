@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1748683514.177175321, "rt":1.67, "ut":0.11, "st":0.09}}
+{"vcselab":{"timestamp_begin":1748683515.895009666, "rt":1.15, "ut":0.14, "st":0.04}}
+{"link":{"timestamp_begin":1748683517.079505594, "rt":0.15, "ut":0.11, "st":0.03}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1748683513.887100799}
+{"VCS_COMP_START_TIME": 1748683513.887100799}
+{"VCS_COMP_END_TIME": 1748683517.302438025}
+{"VCS_USER_OPTIONS": "-full64 8_bit_full_adder_tb.v -debug_access+all -lca -kdb"}
+{"vcs1": {"peak_mem": 494048}}
+{"vcselab": {"peak_mem": 176452}}

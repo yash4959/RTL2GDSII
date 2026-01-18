@@ -1,0 +1,18 @@
+<Database>
+versionNumber:2
+Name/home/student/Downloads/23bec090/RTL2GDSII/ICCII/check_design.ems
+Creation TimeMon Jun  2 17:13:47 2025
+Modified TimeMon Jun  2 17:13:48 2025
+Design Nameful_bit
+Library NameFUL_BIT_LIB_YASH_6
+</Database>
+<RuleCount>
+CTS-9141
+DFT-0111
+</RuleCount>
+<UserDefinedRules>
+</UserDefinedRules>
+<Messages>
+DFT-011Informationreason10
+CTS-914Warningportclk10
+</Messages>
